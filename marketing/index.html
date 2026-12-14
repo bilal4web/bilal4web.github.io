@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="color-scheme" content="light dark" />
-  <meta name="description" content="Bilal Ahmad — Meta ads specialist & media buyer for ecommerce. 50 jobs, 2,000+ hours, 100% Job Success Score on Upwork." />
+  <meta name="description" content="Bilal Ahmad — Meta ads specialist & media buyer for ecommerce. 50 jobs, 2,000+ hours, 100% Job Success Score on Upwork, 3.58x ROAS on own-brand campaign." />
   <link rel="icon" href="data:," />
   <title>Bilal Ahmad · Marketing Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -179,6 +179,22 @@
     .skill-block ul { display: grid; gap: 11px; margin: 0; padding: 0; list-style: none; color: var(--muted); }
     .skill-block li { position: relative; padding-left: 18px; }
     .skill-block li::before { content: "—"; position: absolute; left: 0; color: var(--accent); }
+    .results-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; border-top: 1px solid var(--line); padding-top: 28px; }
+    .result b { display: block; font-size: clamp(25px, 3vw, 40px); letter-spacing: -.04em; line-height: 1.1; }
+    .result h3 { margin: 12px 0 8px; font-size: 20px; }
+    .result p { margin: 0; color: var(--muted); font-size: 14px; }
+    .figma-link {
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-top: 28px;
+      color: var(--accent-ink);
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 13px;
+      font-weight: 500;
+      text-underline-offset: 4px;
+    }
     .quotes { border-top: 1px solid var(--line); }
     .quote { padding: 32px 0; border-bottom: 1px solid var(--line); }
     .quote:last-child { border-bottom: 0; }
@@ -231,6 +247,7 @@
       .section { grid-template-columns: 1fr; gap: 20px; padding: 54px 0; }
       .section-label { position: static; }
       .skills-grid { grid-template-columns: 1fr; }
+      .results-grid { grid-template-columns: 1fr; gap: 24px; }
       .skill-block:nth-child(odd) { border-right: 0; }
       .skill-block:nth-child(even) { padding-left: 0; }
       .skill-block { min-height: 0; }
@@ -252,6 +269,8 @@
       <a class="home" href="../">← All portfolios</a>
       <nav>
         <a href="#services">Services</a>
+        <a href="#results">Results</a>
+        <a href="#work">Work</a>
         <a href="#feedback">Client feedback</a>
         <a href="#contact">Contact</a>
       </nav>
@@ -266,7 +285,7 @@
         </h1>
       </div>
       <div class="hero-note">
-        <p>Paid social for ecommerce brands — campaign strategy and management, full tracking setup, and account audits — with hands-on experience running ads for my own Shopify store.</p>
+        <p>Paid social for ecommerce brands — campaign strategy and management, full tracking setup, and account audits — for agency clients at CIELO Agency and for my own Shopify store.</p>
         <div class="available"><span class="pulse" aria-hidden="true"></span> Peshawar, Pakistan · open to remote work</div>
       </div>
     </header>
@@ -283,12 +302,14 @@
       <p class="section-label">02 / SERVICES</p>
       <div>
         <h2>Full-funnel<br>paid social.</h2>
-        <p class="lead">I run paid social for my own Shopify store (blumora.pk) and am associated with DigiHelp Marketing agency.</p>
+        <p class="lead">Digital Marketing Specialist at CIELO Agency (remote, since February 2025). I also run paid social for my own Shopify store (blumora.pk) and am associated with DigiHelp Marketing agency.</p>
         <div class="skills-grid">
           <article class="skill-block">
             <h3>Campaigns</h3>
             <ul>
               <li>Meta ads strategy, setup and management</li>
+              <li>Google and TikTok ads</li>
+              <li>Creative direction and ad angles</li>
               <li>Shopify funnels</li>
               <li>Retargeting</li>
             </ul>
@@ -305,8 +326,58 @@
       </div>
     </section>
 
+    <section class="section" id="results">
+      <p class="section-label">03 / RESULTS</p>
+      <div>
+        <h2>Numbers first,<br>then the story.</h2>
+        <div class="results-grid">
+          <article class="result">
+            <b>3.58x</b>
+            <h3>Hismile V34 campaign</h3>
+            <p>Return on ad spend on my own-brand campaign — Rs 95,445 spend over 18 days, owned end to end.</p>
+          </article>
+          <article class="result">
+            <b>Own store</b>
+            <h3>Blumora (Durrani Traders)</h3>
+            <p>Full-funnel Meta ads for my own Shopify store, blumora.pk — Pixel and Conversions API tracking throughout.</p>
+          </article>
+          <article class="result">
+            <b>Agency</b>
+            <h3>CIELO Agency</h3>
+            <p>Digital Marketing Specialist, remote, since February 2025 — paid social for agency clients.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="work">
+      <p class="section-label">04 / SELECTED WORK</p>
+      <div>
+        <h2>Ads &amp; funnels,<br>from CIELO Agency.</h2>
+        <p class="lead">Selected work from CIELO Agency, where I work as Digital Marketing Specialist (remote, since February 2025). Full board on Figma.</p>
+        <div class="results-grid">
+          <article class="result">
+            <b>CHIZL</b>
+            <h3>Finance &amp; fintech ads</h3>
+            <p>Meta ads for finance brands, including “Institutional tools cost $30k/yr. Retail tools miss the data. Chizl bridges both.” and “The future of finance brands isn't what you think”.</p>
+          </article>
+          <article class="result">
+            <b>LISOLA</b>
+            <h3>Brand &amp; creative direction</h3>
+            <p>Brand direction and moodboards, including LISOLA identity work and the 2Day Peptides and CADABRA moodboards.</p>
+          </article>
+          <article class="result">
+            <b>CIELO</b>
+            <h3>Funnels &amp; freebies</h3>
+            <p>Funnel and freebie campaigns, including the Claude Skills ads, the “Traffic isn't the problem. What it lands on is.” free-audit ads, and social media offer boards.</p>
+          </article>
+        </div>
+        <a class="figma-link" href="https://www.figma.com/buzz/fOhDSbQcYGkNGYhbEfREDd/CIELO-ADS---FUNNELS" target="_blank" rel="noopener noreferrer">View the full CIELO ads &amp; funnels board on Figma <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
     <section class="section" id="feedback">
-      <p class="section-label">03 / CLIENT FEEDBACK</p>
+      <p class="section-label">05 / CLIENT FEEDBACK</p>
       <div>
         <h2>What clients<br>say.</h2>
         <div class="quotes">
@@ -327,10 +398,11 @@
     </section>
 
     <section class="section" id="contact">
-      <p class="section-label">04 / CONTACT</p>
+      <p class="section-label">06 / CONTACT</p>
       <div>
         <h2>Let’s talk<br>growth.</h2>
         <div class="contact-links">
+          <a href="https://wa.me/923159057497" target="_blank" rel="noopener noreferrer">WhatsApp +92 315 9057497 <span aria-hidden="true">↗</span></a>
           <a href="mailto:bilal.dourani@outlook.com">bilal.dourani@outlook.com <span aria-hidden="true">↗</span></a>
           <a href="https://www.linkedin.com/in/bilal-ahmad-durrani" target="_blank" rel="noopener noreferrer">linkedin.com/in/bilal-ahmad-durrani <span aria-hidden="true">↗</span></a>
         </div>
