@@ -180,6 +180,7 @@
     .skill-block li { position: relative; padding-left: 18px; }
     .skill-block li::before { content: "—"; position: absolute; left: 0; color: var(--accent); }
     .results-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; border-top: 1px solid var(--line); padding-top: 28px; }
+    .results-grid.four { grid-template-columns: 1fr 1fr; }
     .result b { display: block; font-size: clamp(25px, 3vw, 40px); letter-spacing: -.04em; line-height: 1.1; }
     .result h3 { margin: 12px 0 8px; font-size: 20px; }
     .result p { margin: 0; color: var(--muted); font-size: 14px; }
@@ -248,6 +249,7 @@
       .section-label { position: static; }
       .skills-grid { grid-template-columns: 1fr; }
       .results-grid { grid-template-columns: 1fr; gap: 24px; }
+      .results-grid.four { grid-template-columns: 1fr; }
       .skill-block:nth-child(odd) { border-right: 0; }
       .skill-block:nth-child(even) { padding-left: 0; }
       .skill-block { min-height: 0; }
@@ -355,7 +357,7 @@
       <div>
         <h2>Ads &amp; funnels,<br>from CIELO Agency.</h2>
         <p class="lead">Selected work from CIELO Agency, where I work as Digital Marketing Specialist (remote, since February 2025). Full board on Figma.</p>
-        <div class="results-grid">
+        <div class="results-grid four">
           <article class="result">
             <b>CHIZL</b>
             <h3>Finance &amp; fintech ads</h3>
@@ -371,8 +373,15 @@
             <h3>Funnels &amp; freebies</h3>
             <p>Funnel and freebie campaigns, including the Claude Skills ads, the “Traffic isn't the problem. What it lands on is.” free-audit ads, and social media offer boards.</p>
           </article>
+          <article class="result">
+            <b>AGE REJUVENATION</b>
+            <h3>Medical &amp; wellness content</h3>
+            <p>Social posts, ad banners and landing pages for Age Rejuvenation, a Florida medical and wellness clinic, including “BUY 40 BOTOX UNITS AND GET 10 FREE”, “Look younger Without Surgery” and “Wellness is a journey, not a destination.”</p>
+          </article>
         </div>
         <a class="figma-link" href="https://www.figma.com/buzz/fOhDSbQcYGkNGYhbEfREDd/CIELO-ADS---FUNNELS" target="_blank" rel="noopener noreferrer">View the full CIELO ads &amp; funnels board on Figma <span aria-hidden="true">↗</span></a>
+        <br>
+        <a class="figma-link" href="https://www.figma.com/design/2Ewbl40xkZdWtaFXifHLYx/Age-Rejuvenation---Sub-Brands-Content" target="_blank" rel="noopener noreferrer">View the Age Rejuvenation content board on Figma <span aria-hidden="true">↗</span></a>
       </div>
     </section>
 
