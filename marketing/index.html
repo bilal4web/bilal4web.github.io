@@ -4,44 +4,47 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="color-scheme" content="light dark" />
-  <meta name="description" content="Bilal Ahmad — Meta ads specialist & media buyer for ecommerce. 50 jobs, 2,000+ hours, 100% Job Success Score on Upwork, 3.58x ROAS on own-brand campaign." />
+  <meta name="description" content="Bilal Ahmad, Meta ads specialist and media buyer for ecommerce. Pick a service, send the order. 50 jobs, 2,000+ hours, 100% Job Success Score on Upwork, 3.58x ROAS on own-brand campaign." />
   <link rel="icon" href="data:," />
   <title>Bilal Ahmad · Marketing Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Libre+Franklin:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Libre+Franklin:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
     :root {
       color-scheme: light dark;
-      --bg: #f3f1eb;
-      --surface: #ffffff;
-      --ink: #161a1d;
-      --muted: #565d60;
-      --line: #c9c9c1;
-      --soft: #e7e4dc;
+      --bg: #f6f1e7;
+      --surface: #fffdf7;
+      --paper: #fbf7ee;
+      --ink: #2b2118;
+      --muted: #6f6257;
+      --line: #ddd3c0;
+      --soft: #ece5d3;
       --accent: #d94b2b;
       --accent-ink: #8b210d;
       --signal: #0a6b58;
-      --shadow: rgba(29, 31, 32, .08);
+      --shadow: rgba(43, 33, 24, .12);
     }
     @media (prefers-color-scheme: dark) {
       :root {
-        --bg: #111517;
-        --surface: #181d20;
-        --ink: #f2f0e9;
-        --muted: #b5bab8;
-        --line: #3b4345;
-        --soft: #242b2d;
+        --bg: #171310;
+        --surface: #221b15;
+        --paper: #1e1813;
+        --ink: #f2ece1;
+        --muted: #b8aa98;
+        --line: #3d332a;
+        --soft: #2b241c;
         --accent: #ff7758;
         --accent-ink: #ffad98;
         --signal: #61cbb4;
-        --shadow: rgba(0, 0, 0, .28);
+        --shadow: rgba(0, 0, 0, .35);
       }
     }
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
     body {
       margin: 0;
+      padding-bottom: 110px;
       background: var(--bg);
       color: var(--ink);
       font-family: "Libre Franklin", sans-serif;
@@ -50,153 +53,114 @@
       -webkit-font-smoothing: antialiased;
     }
     a { color: inherit; }
-    a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
-    .page {
-      width: min(1180px, calc(100% - 40px));
-      margin: 0 auto;
-      padding: 34px 0 72px;
-    }
+    a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+    .hand { font-family: "Caveat", cursive; }
+    .mono { font-family: "IBM Plex Mono", monospace; }
+    .page { width: min(1180px, calc(100% - 40px)); margin: 0 auto; padding: 34px 0 72px; }
     .rail {
       display: flex;
-      align-items: center;
+      align-items: baseline;
       justify-content: space-between;
       gap: 20px;
-      padding-bottom: 18px;
+      padding-bottom: 16px;
       border-bottom: 1px solid var(--line);
-      font-family: "IBM Plex Mono", monospace;
-      font-size: 12px;
-      color: var(--muted);
     }
-    .rail strong { color: var(--ink); font-weight: 500; }
-    .rail nav { display: flex; flex-wrap: wrap; gap: 16px; justify-content: flex-end; }
-    .rail a { text-decoration: none; }
-    .rail a:hover { color: var(--accent); }
-    .rail .home { color: var(--accent-ink); font-weight: 500; }
+    .rail .home { font-family: "Caveat", cursive; font-size: 26px; font-weight: 600; color: var(--accent-ink); text-decoration: none; }
+    .rail nav { display: flex; flex-wrap: wrap; gap: 4px 20px; justify-content: flex-end; }
+    .rail nav a { font-family: "Caveat", cursive; font-size: 23px; font-weight: 600; text-decoration: none; }
+    .rail nav a:hover { color: var(--accent); text-decoration: underline; text-decoration-style: wavy; text-underline-offset: 4px; }
     .hero {
       display: grid;
-      grid-template-columns: minmax(0, 1.25fr) minmax(300px, .75fr);
+      grid-template-columns: minmax(0, 1.15fr) minmax(300px, .85fr);
       gap: 48px;
-      align-items: end;
-      min-height: 510px;
-      padding: 70px 0 54px;
-      border-bottom: 1px solid var(--line);
-    }
-    .index {
-      margin: 0 0 24px;
-      font-family: "IBM Plex Mono", monospace;
-      color: var(--accent);
-      font-size: 13px;
-    }
-    h1 {
-      max-width: 790px;
-      margin: 0;
-      font-size: clamp(48px, 8.2vw, 106px);
-      line-height: .91;
-      letter-spacing: -.065em;
-      font-weight: 800;
-    }
-    h1 .role {
-      display: block;
-      margin-top: 18px;
-      color: var(--muted);
-      font-size: .42em;
-      line-height: 1.05;
-      letter-spacing: -.045em;
-      font-weight: 500;
-    }
-    .hero-note {
-      position: relative;
-      padding: 26px 0 4px 28px;
-      border-left: 1px solid var(--line);
-    }
-    .hero-note::before {
-      content: "";
-      position: absolute;
-      left: -5px;
-      top: 0;
-      width: 9px;
-      height: 9px;
-      border-radius: 50%;
-      background: var(--accent);
-    }
-    .hero-note p { margin: 0; font-size: 18px; line-height: 1.6; }
-    .hero-note .available {
-      display: flex;
       align-items: center;
-      gap: 9px;
-      margin-top: 30px;
-      font-family: "IBM Plex Mono", monospace;
-      font-size: 12px;
-      color: var(--signal);
-    }
-    .pulse { width: 8px; height: 8px; border-radius: 50%; background: currentColor; box-shadow: 0 0 0 4px color-mix(in srgb, currentColor 16%, transparent); }
-    .metrics {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
+      padding: 64px 0 52px;
       border-bottom: 1px solid var(--line);
     }
-    .metric {
-      min-height: 130px;
-      padding: 24px 20px 24px 0;
-      border-right: 1px solid var(--line);
+    .index { margin: 0 0 14px; font-family: "Caveat", cursive; font-size: 26px; font-weight: 600; color: var(--accent); }
+    h1 { margin: 0; font-family: "Caveat", cursive; font-size: clamp(64px, 9vw, 118px); font-weight: 700; line-height: .95; letter-spacing: 0; }
+    .role { display: block; margin-top: 20px; font-family: "Libre Franklin", sans-serif; font-size: clamp(20px, 2.4vw, 27px); font-weight: 600; line-height: 1.25; letter-spacing: -.02em; color: var(--muted); }
+    .hero-note { margin: 26px 0 0; max-width: 560px; font-size: 18px; line-height: 1.6; }
+    .hero-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; margin-top: 30px; }
+    .btn {
+      display: inline-block;
+      padding: 14px 26px;
+      border: 2px solid var(--accent);
+      border-radius: 999px;
+      background: var(--accent);
+      color: #fff;
+      font-family: "Caveat", cursive;
+      font-size: 26px;
+      font-weight: 700;
+      line-height: 1;
+      text-decoration: none;
+      cursor: pointer;
     }
+    .btn:hover { background: var(--accent-ink); border-color: var(--accent-ink); }
+    .btn.ghost { background: transparent; color: var(--accent-ink); }
+    .btn.ghost:hover { background: var(--soft); }
+    .available { display: flex; align-items: center; gap: 9px; margin-top: 28px; font-family: "IBM Plex Mono", monospace; font-size: 12px; color: var(--signal); }
+    .pulse { width: 8px; height: 8px; border-radius: 50%; background: currentColor; box-shadow: 0 0 0 4px rgba(10, 107, 88, .16); }
+    .shop-scene { width: 100%; height: auto; display: block; }
+    .steam { animation: steam-rise 3.2s ease-in-out infinite; }
+    .steam.two { animation-delay: 1.1s; }
+    .sway { transform-origin: 50% 100%; transform-box: fill-box; animation: sway 4.5s ease-in-out infinite; }
+    @keyframes steam-rise { 0% { opacity: 0; transform: translateY(4px); } 40% { opacity: .9; } 100% { opacity: 0; transform: translateY(-8px); } }
+    @keyframes sway { 0%, 100% { transform: rotate(-2deg); } 50% { transform: rotate(2.5deg); } }
+    .metrics { display: grid; grid-template-columns: repeat(4, 1fr); border-bottom: 1px solid var(--line); }
+    .metric { min-height: 130px; padding: 24px 20px 24px 0; border-right: 1px solid var(--line); }
     .metric + .metric { padding-left: 24px; }
     .metric:last-child { border-right: 0; }
     .metric b { display: block; font-size: clamp(25px, 3vw, 40px); letter-spacing: -.04em; line-height: 1.1; }
     .metric span { display: block; margin-top: 9px; color: var(--muted); font-size: 13px; }
-    .metrics-note {
-      padding: 14px 0;
-      border-bottom: 1px solid var(--line);
-      font-family: "IBM Plex Mono", monospace;
-      font-size: 12px;
-      color: var(--muted);
-    }
+    .metrics-note { padding: 14px 0; border-bottom: 1px solid var(--line); font-family: "IBM Plex Mono", monospace; font-size: 12px; color: var(--muted); }
     section { scroll-margin-top: 22px; }
-    .section {
-      display: grid;
-      grid-template-columns: 210px minmax(0, 1fr);
-      gap: 48px;
-      padding: 68px 0;
-      border-bottom: 1px solid var(--line);
+    .section { padding: 68px 0; border-bottom: 1px solid var(--line); }
+    .section-label { margin: 0 0 12px; font-family: "Caveat", cursive; font-size: 26px; font-weight: 600; color: var(--accent); }
+    h2 { margin: 0 0 18px; font-family: "Caveat", cursive; font-size: clamp(44px, 5.4vw, 68px); font-weight: 700; line-height: 1; }
+    .lead { max-width: 730px; margin: 0 0 40px; color: var(--muted); font-size: 19px; }
+    .menu-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+    .menu-card {
+      position: relative;
+      padding: 28px 28px 26px;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      background: var(--surface);
+      box-shadow: 0 2px 0 var(--soft);
     }
-    .section-label {
-      position: sticky;
-      top: 20px;
-      align-self: start;
-      margin: 0;
-      font-family: "IBM Plex Mono", monospace;
-      color: var(--accent);
-      font-size: 12px;
-      font-weight: 500;
+    .menu-card.picked { border-color: var(--accent); border-width: 2px; padding: 27px 27px 25px; background: var(--paper); box-shadow: 0 4px 14px var(--shadow); }
+    .menu-card .doodle { width: 58px; height: 58px; margin-bottom: 14px; color: var(--accent); }
+    .menu-card h3 { margin: 0 0 10px; font-family: "Caveat", cursive; font-size: 34px; font-weight: 700; line-height: 1.05; }
+    .menu-card p { margin: 0; color: var(--muted); font-size: 15px; }
+    .menu-card .goodfor { margin-top: 14px; font-family: "IBM Plex Mono", monospace; font-size: 12px; color: var(--muted); }
+    .menu-card .tag {
+      position: absolute; top: 18px; right: 18px;
+      padding: 3px 10px; border-radius: 999px;
+      background: var(--soft); color: var(--accent-ink);
+      font-family: "IBM Plex Mono", monospace; font-size: 11px; font-weight: 500;
     }
-    h2 { margin: 0 0 30px; font-size: clamp(30px, 4vw, 54px); line-height: 1; letter-spacing: -.045em; }
-    .lead { max-width: 730px; margin: 0 0 40px; color: var(--muted); font-size: 20px; }
-    .skills-grid { display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid var(--line); }
-    .skill-block { min-height: 250px; padding: 28px 28px 30px 0; border-bottom: 1px solid var(--line); }
-    .skill-block:nth-child(odd) { border-right: 1px solid var(--line); }
-    .skill-block:nth-child(even) { padding-left: 28px; }
-    .skill-block h3 { margin: 0 0 20px; font-size: 22px; }
-    .skill-block ul { display: grid; gap: 11px; margin: 0; padding: 0; list-style: none; color: var(--muted); }
-    .skill-block li { position: relative; padding-left: 18px; }
-    .skill-block li::before { content: "—"; position: absolute; left: 0; color: var(--accent); }
-    .results-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; border-top: 1px solid var(--line); padding-top: 28px; }
-    .results-grid.four { grid-template-columns: 1fr 1fr; }
+    .add-btn {
+      margin-top: 20px; padding: 10px 20px;
+      border: 2px solid var(--accent); border-radius: 999px;
+      background: transparent; color: var(--accent-ink);
+      font-family: "Caveat", cursive; font-size: 24px; font-weight: 700; line-height: 1;
+      cursor: pointer;
+    }
+    .add-btn:hover { background: var(--soft); }
+    .menu-card.picked .add-btn { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .menu-foot { margin-top: 26px; font-family: "Caveat", cursive; font-size: 26px; font-weight: 600; color: var(--muted); }
+    .results-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; border-top: 1px solid var(--line); padding-top: 28px; }
+    .results-grid.two { grid-template-columns: 1fr 1fr; }
     .result b { display: block; font-size: clamp(25px, 3vw, 40px); letter-spacing: -.04em; line-height: 1.1; }
-    .result h3 { margin: 12px 0 8px; font-size: 20px; }
+    .result h3 { margin: 12px 0 8px; font-family: "Caveat", cursive; font-size: 30px; font-weight: 700; line-height: 1.1; }
     .result p { margin: 0; color: var(--muted); font-size: 14px; }
     .figma-link {
-      display: inline-flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 8px;
-      margin-top: 28px;
-      color: var(--accent-ink);
-      font-family: "IBM Plex Mono", monospace;
-      font-size: 13px;
-      font-weight: 500;
+      display: inline-flex; flex-wrap: wrap; align-items: center; gap: 8px;
+      margin-top: 28px; color: var(--accent-ink);
+      font-family: "IBM Plex Mono", monospace; font-size: 13px; font-weight: 500;
       text-underline-offset: 4px;
     }
-    .examples-title { margin: 56px 0 8px; font-size: 24px; }
+    .examples-title { margin: 56px 0 8px; font-family: "Caveat", cursive; font-size: 36px; font-weight: 700; }
     .examples-note { margin: 0 0 28px; color: var(--muted); font-size: 15px; }
     .examples-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
     .example { margin: 0; }
@@ -211,98 +175,134 @@
     .quotes { border-top: 1px solid var(--line); }
     .quote { padding: 32px 0; border-bottom: 1px solid var(--line); }
     .quote:last-child { border-bottom: 0; }
-    .quote blockquote {
-      margin: 0 0 18px;
-      max-width: 820px;
-      font-size: clamp(20px, 2.6vw, 30px);
-      line-height: 1.32;
-      letter-spacing: -.03em;
-      font-weight: 600;
-    }
+    .quote blockquote { margin: 0 0 18px; max-width: 820px; font-size: clamp(20px, 2.6vw, 30px); line-height: 1.32; letter-spacing: -.03em; font-weight: 600; }
     .quote .cite { font-family: "IBM Plex Mono", monospace; font-size: 12px; color: var(--muted); }
     .quote .stars { color: var(--accent); letter-spacing: 3px; }
-    .contact-links { display: grid; gap: 14px; max-width: 720px; }
+    .receipt {
+      max-width: 720px; margin-bottom: 32px; padding: 22px 24px;
+      border: 1px dashed var(--line); border-radius: 14px; background: var(--paper);
+    }
+    .receipt h3 { margin: 0 0 10px; font-family: "Caveat", cursive; font-size: 30px; font-weight: 700; }
+    .receipt ul { margin: 0; padding-left: 20px; }
+    .receipt li { margin: 4px 0; }
+    .receipt .empty { color: var(--muted); font-size: 15px; }
+    .order-form { display: grid; gap: 18px; max-width: 720px; }
+    .order-form label { display: block; font-family: "IBM Plex Mono", monospace; font-size: 12px; color: var(--muted); }
+    .order-form input, .order-form select, .order-form textarea {
+      width: 100%; margin-top: 6px; padding: 12px 14px;
+      border: 1px solid var(--line); border-radius: 10px;
+      background: var(--surface); color: var(--ink);
+      font-family: "Libre Franklin", sans-serif; font-size: 16px;
+    }
+    .order-form textarea { min-height: 110px; resize: vertical; }
+    .form-note { max-width: 720px; margin: 14px 0 0; color: var(--muted); font-size: 14px; }
+    .contact-links { display: grid; gap: 14px; max-width: 720px; margin-top: 36px; }
     .contact-links a {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      color: var(--accent-ink);
-      font-family: "IBM Plex Mono", monospace;
-      font-size: 14px;
-      font-weight: 500;
-      text-underline-offset: 4px;
-      overflow-wrap: anywhere;
+      display: inline-flex; align-items: center; gap: 8px;
+      color: var(--accent-ink); font-family: "IBM Plex Mono", monospace; font-size: 14px; font-weight: 500;
+      text-underline-offset: 4px; overflow-wrap: anywhere;
     }
     footer {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      gap: 8px 20px;
-      margin-top: 62px;
-      padding-top: 18px;
-      border-top: 1px solid var(--line);
-      font-family: "IBM Plex Mono", monospace;
-      color: var(--muted);
-      font-size: 11px;
+      display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 20px;
+      margin-top: 62px; padding-top: 18px; border-top: 1px solid var(--line);
+      font-family: "IBM Plex Mono", monospace; color: var(--muted); font-size: 11px;
     }
     .top-link { text-decoration-thickness: 1px; text-underline-offset: 4px; }
+    .order-bar {
+      position: fixed; left: 50%; bottom: 16px; transform: translateX(-50%);
+      width: min(920px, calc(100% - 28px));
+      display: flex; align-items: center; justify-content: space-between; gap: 14px;
+      padding: 12px 12px 12px 22px;
+      border: 1px solid var(--line); border-radius: 999px;
+      background: var(--surface); box-shadow: 0 8px 28px var(--shadow);
+      z-index: 50;
+    }
+    .order-bar .order-text { font-family: "Caveat", cursive; font-size: 24px; font-weight: 600; line-height: 1.15; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .order-bar .order-text .count { color: var(--accent); }
+    .order-bar .btn { flex: none; padding: 10px 22px; font-size: 24px; }
     @media (max-width: 780px) {
       .page { width: min(100% - 28px, 680px); padding-top: 22px; }
       .rail { align-items: flex-start; flex-wrap: wrap; }
-      .rail nav { gap: 8px 14px; }
-      .hero { grid-template-columns: 1fr; gap: 44px; min-height: auto; padding: 54px 0 44px; }
-      h1 { font-size: clamp(51px, 15vw, 82px); }
-      .hero-note { margin-left: 3px; }
+      .rail nav { gap: 4px 16px; }
+      .hero { grid-template-columns: 1fr; gap: 36px; padding: 50px 0 44px; }
+      h1 { font-size: clamp(64px, 17vw, 92px); }
       .metrics { grid-template-columns: 1fr 1fr; }
       .metric { min-height: 112px; border-bottom: 1px solid var(--line); }
       .metric:nth-child(2) { border-right: 0; }
       .metric:nth-child(3), .metric:nth-child(4) { border-bottom: 0; }
       .metric:nth-child(3) { padding-left: 0; }
-      .section { grid-template-columns: 1fr; gap: 20px; padding: 54px 0; }
-      .section-label { position: static; }
-      .skills-grid { grid-template-columns: 1fr; }
+      .section { padding: 54px 0; }
+      .menu-grid { grid-template-columns: 1fr; }
       .results-grid { grid-template-columns: 1fr; gap: 24px; }
-      .results-grid.four { grid-template-columns: 1fr; }
+      .results-grid.two { grid-template-columns: 1fr; }
       .examples-grid { grid-template-columns: 1fr; }
-      .skill-block:nth-child(odd) { border-right: 0; }
-      .skill-block:nth-child(even) { padding-left: 0; }
-      .skill-block { min-height: 0; }
+      .order-bar { border-radius: 18px; flex-wrap: wrap; justify-content: center; text-align: center; }
+      .order-bar .order-text { white-space: normal; }
       footer { align-items: flex-end; }
     }
     @media (max-width: 420px) {
-      h1 { font-size: clamp(44px, 14vw, 60px); }
+      h1 { font-size: clamp(56px, 16vw, 72px); }
       .metrics { grid-template-columns: 1fr; }
       .metric, .metric + .metric { padding: 20px 0; border-right: 0; border-bottom: 1px solid var(--line); }
       .metric:nth-child(3) { border-bottom: 1px solid var(--line); }
       .metric:last-child { border-bottom: 0; }
     }
-    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .steam, .sway { animation: none; }
+    }
   </style>
 </head>
 <body id="top">
   <main class="page">
     <div class="rail" aria-label="Page navigation">
-      <a class="home" href="../">← All portfolios</a>
+      <a class="home" href="../">← all portfolios</a>
       <nav>
-        <a href="#services">Services</a>
-        <a href="#results">Results</a>
-        <a href="#work">Work</a>
-        <a href="#feedback">Client feedback</a>
-        <a href="#contact">Contact</a>
+        <a href="#menu">menu</a>
+        <a href="#results">results</a>
+        <a href="#work">work</a>
+        <a href="#feedback">feedback</a>
+        <a href="#order">send the order</a>
       </nav>
     </div>
 
     <header class="hero">
       <div>
-        <p class="index">01 / MARKETING PORTFOLIO</p>
-        <h1>
-          Bilal Ahmad
-          <span class="role">Meta ads specialist &amp; media buyer for ecommerce.</span>
-        </h1>
-      </div>
-      <div class="hero-note">
-        <p>Paid social for ecommerce brands — campaign strategy and management, full tracking setup, and account audits — for agency clients at CIELO Agency and for my own Shopify store.</p>
+        <p class="index">01 / marketing portfolio</p>
+        <h1>Bilal Ahmad</h1>
+        <span class="role">Meta ads specialist and media buyer for ecommerce.</span>
+        <p class="hero-note">Paid social for ecommerce brands. Campaign strategy and management, full tracking setup, and account audits. For agency clients at CIELO Agency and for my own Shopify store.</p>
+        <div class="hero-cta">
+          <a class="btn" href="#menu">start your order ↓</a>
+          <a class="btn ghost" href="#results">see the results</a>
+        </div>
         <div class="available"><span class="pulse" aria-hidden="true"></span> Peshawar, Pakistan · open to remote work</div>
+      </div>
+      <div aria-hidden="true">
+        <svg class="shop-scene" viewBox="0 0 420 340" fill="none" role="img" aria-label="A small illustrated shop with a coffee cup, a plant and a laptop showing growing results">
+          <path d="M30 78 L390 78 L378 34 L42 34 Z" fill="#d94b2b" opacity=".92"/>
+          <path d="M78 78 L90 34 M138 78 L144 34 M204 78 L204 34 M270 78 L264 34 M330 78 L318 34" stroke="#fffdf7" stroke-width="7" stroke-linecap="round"/>
+          <path d="M30 78 Q60 92 90 78 Q120 92 150 78 Q180 92 210 78 Q240 92 270 78 Q300 92 330 78 Q360 92 390 78" stroke="#8b210d" stroke-width="3" stroke-linecap="round"/>
+          <rect x="52" y="238" width="316" height="12" rx="6" fill="#2b2118" opacity=".85"/>
+          <path d="M96 238 L96 196 M96 196 L150 196 M150 238" stroke="#2b2118" stroke-width="3" stroke-linecap="round"/>
+          <path class="steam" d="M112 182 Q106 170 112 158 Q118 146 112 136" stroke="#6f6257" stroke-width="3" stroke-linecap="round"/>
+          <path class="steam two" d="M130 182 Q136 170 130 158 Q124 146 130 136" stroke="#6f6257" stroke-width="3" stroke-linecap="round"/>
+          <path d="M96 196 h54 v22 a12 12 0 0 1 -12 12 h-30 a12 12 0 0 1 -12 -12 Z" fill="#fffdf7" stroke="#2b2118" stroke-width="3"/>
+          <path d="M150 204 q18 2 14 12 q-4 8 -16 6" stroke="#2b2118" stroke-width="3" stroke-linecap="round"/>
+          <path d="M250 238 v-38 h10 v38 M260 238 v-52 M270 238 v-30" stroke="#0a6b58" stroke-width="3" stroke-linecap="round"/>
+          <path class="sway" d="M260 186 q-22 -8 -26 -30 q20 -2 26 30 Z M260 186 q4 -24 24 -30 q4 22 -24 30 Z" fill="#0a6b58"/>
+          <path d="M238 238 h44 l-6 26 h-32 Z" fill="#d94b2b"/>
+          <rect x="300" y="168" width="86" height="56" rx="8" fill="#fffdf7" stroke="#2b2118" stroke-width="3"/>
+          <path d="M312 214 v-14 M326 214 v-24 M340 214 v-34 M354 214 v-18" stroke="#d94b2b" stroke-width="5" stroke-linecap="round"/>
+          <path d="M308 200 l10 -8 12 6 12 -12 12 4" stroke="#0a6b58" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M296 238 h94" stroke="#2b2118" stroke-width="3" stroke-linecap="round"/>
+          <g transform="rotate(-4 330 96)">
+            <rect x="306" y="82" width="48" height="30" rx="6" fill="#fffdf7" stroke="#2b2118" stroke-width="3"/>
+            <text x="330" y="103" text-anchor="middle" font-family="Caveat, cursive" font-size="20" font-weight="700" fill="#2b2118">open</text>
+          </g>
+          <path d="M60 120 l4 8 8 1 -6 6 2 8 -8 -4 -8 4 2 -8 -6 -6 8 -1 Z" fill="#d94b2b"/>
+          <path d="M372 130 l3 6 6 1 -5 5 1 6 -6 -3 -6 3 1 -6 -5 -5 6 -1 Z" fill="#0a6b58"/>
+        </svg>
       </div>
     </header>
 
@@ -312,155 +312,249 @@
       <div class="metric"><b>100%</b><span>Job Success Score</span></div>
       <div class="metric"><b>4.4/5</b><span>across 25 reviews</span></div>
     </div>
-    <div class="metrics-note">All figures from the public Upwork profile — identity-verified, active since 2021.</div>
+    <div class="metrics-note">All figures from the public Upwork profile. Identity verified, active since 2021.</div>
 
-    <section class="section" id="services">
-      <p class="section-label">02 / SERVICES</p>
-      <div>
-        <h2>Full-funnel<br>paid social.</h2>
-        <p class="lead">Digital Marketing Specialist at CIELO Agency (remote, since February 2025). I also run paid social for my own Shopify store (blumora.pk) and am associated with DigiHelp Marketing agency.</p>
-        <div class="skills-grid">
-          <article class="skill-block">
-            <h3>Campaigns</h3>
-            <ul>
-              <li>Meta ads strategy, setup and management</li>
-              <li>Google and TikTok ads</li>
-              <li>Creative direction and ad angles</li>
-              <li>Shopify funnels</li>
-              <li>Retargeting</li>
-            </ul>
-          </article>
-          <article class="skill-block">
-            <h3>Tracking &amp; audits</h3>
-            <ul>
-              <li>Pixel &amp; Conversions API</li>
-              <li>Google Tag Manager &amp; tracking</li>
-              <li>Account audits</li>
-            </ul>
-          </article>
-        </div>
+    <section class="section" id="menu">
+      <p class="section-label">02 / the menu</p>
+      <h2>Pick what you need.</h2>
+      <p class="lead">Four services. Click to add one to your order, then send it at the bottom. No calls, no chasing, just tell me what you want.</p>
+      <div class="menu-grid">
+        <article class="menu-card" id="card-meta">
+          <span class="tag">most popular</span>
+          <svg class="doodle" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M10 26 h12 l20 -12 v36 l-20 -12 h-12 Z" fill="currentColor" stroke="none" opacity=".18"/>
+            <path d="M10 26 h12 l20 -12 v36 l-20 -12 h-12 Z"/>
+            <path d="M48 22 q6 8 0 16 M52 16 q10 14 0 28"/>
+          </svg>
+          <h3>Meta Ads and Performance Marketing</h3>
+          <p>Meta ads strategy, setup and management for ecommerce. Google and TikTok ads too. Pixel and Conversions API tracking throughout.</p>
+          <p class="goodfor">good for: stores ready to scale</p>
+          <button type="button" class="add-btn" data-service="meta" aria-pressed="false">add to order</button>
+        </article>
+        <article class="menu-card" id="card-creative">
+          <svg class="doodle" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M32 8 a14 14 0 0 1 8 25 q-3 3 -3 7 h-10 q0 -4 -3 -7 a14 14 0 0 1 8 -25 Z" fill="currentColor" stroke="none" opacity=".18"/>
+            <path d="M32 8 a14 14 0 0 1 8 25 q-3 3 -3 7 h-10 q0 -4 -3 -7 a14 14 0 0 1 8 -25 Z"/>
+            <path d="M27 46 h10 M28 52 h8"/>
+          </svg>
+          <h3>Creative Strategy</h3>
+          <p>Creative direction and ad angles that make people stop scrolling. Hooks, scripts and testing plans for your best sellers.</p>
+          <p class="goodfor">good for: ads that feel stale</p>
+          <button type="button" class="add-btn" data-service="creative" aria-pressed="false">add to order</button>
+        </article>
+        <article class="menu-card" id="card-funnels">
+          <svg class="doodle" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 10 h40 l-14 20 v14 l-12 8 v-22 Z" fill="currentColor" stroke="none" opacity=".18"/>
+            <path d="M12 10 h40 l-14 20 v14 l-12 8 v-22 Z"/>
+            <path d="M26 52 q4 4 8 0 M32 58 v-4"/>
+          </svg>
+          <h3>Funnels</h3>
+          <p>Shopify funnels and retargeting that turn clicks into customers. Landing pages that match the ad, start to finish.</p>
+          <p class="goodfor">good for: traffic that does not convert</p>
+          <button type="button" class="add-btn" data-service="funnels" aria-pressed="false">add to order</button>
+        </article>
+        <article class="menu-card" id="card-audit">
+          <span class="tag">free</span>
+          <svg class="doodle" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="28" cy="28" r="16" fill="currentColor" stroke="none" opacity=".18"/>
+            <circle cx="28" cy="28" r="16"/>
+            <path d="M40 40 l14 14"/>
+            <path d="M21 28 l5 5 9 -11"/>
+          </svg>
+          <h3>Free Audit</h3>
+          <p>A free audit of your ad account, Pixel and tracking. Traffic is not the problem. What it lands on is.</p>
+          <p class="goodfor">good for: accounts that need a second pair of eyes</p>
+          <button type="button" class="add-btn" data-service="audit" aria-pressed="false">add to order</button>
+        </article>
       </div>
+      <p class="menu-foot">Not sure what you need? Add the free audit, I will tell you honestly.</p>
     </section>
 
     <section class="section" id="results">
-      <p class="section-label">03 / RESULTS</p>
-      <div>
-        <h2>Numbers first,<br>then the story.</h2>
-        <div class="results-grid">
-          <article class="result">
-            <b>3.58x</b>
-            <h3>Hismile V34 campaign</h3>
-            <p>Return on ad spend on my own-brand campaign — Rs 95,445 spend over 18 days, owned end to end.</p>
-          </article>
-          <article class="result">
-            <b>Own store</b>
-            <h3>Blumora (Durrani Traders)</h3>
-            <p>Full-funnel Meta ads for my own Shopify store, blumora.pk — Pixel and Conversions API tracking throughout.</p>
-          </article>
-          <article class="result">
-            <b>Agency</b>
-            <h3>CIELO Agency</h3>
-            <p>Digital Marketing Specialist, remote, since February 2025 — paid social for agency clients.</p>
-          </article>
-        </div>
+      <p class="section-label">03 / results</p>
+      <h2>Numbers first, then the story.</h2>
+      <p class="lead">Real accounts, real spend, managed by me. Agency board work is shown separately below and is not counted here.</p>
+      <div class="results-grid">
+        <article class="result">
+          <b>3.58x</b>
+          <h3>Hismile V34 campaign</h3>
+          <p>Return on ad spend on my own-brand campaign. Rs 95,445 spend over 18 days, owned end to end.</p>
+        </article>
+        <article class="result">
+          <b>$62,113.71</b>
+          <h3>Managed ad spend, all time</h3>
+          <p>Total USD managed spend from November 2023 to December 2026, across 23 ad accounts I managed myself.</p>
+        </article>
+        <article class="result">
+          <b>609</b>
+          <h3>Purchases, Lashes Leads Forever</h3>
+          <p>Purchases from $33,299.10 in managed spend.</p>
+        </article>
+        <article class="result">
+          <b>90</b>
+          <h3>Leads, CIELO Moodboard</h3>
+          <p>Leads from $780.76 in managed spend.</p>
+        </article>
+        <article class="result">
+          <b>$13,099.87</b>
+          <h3>Managed spend, Peppy</h3>
+          <p>Managed spend on Peppy campaigns.</p>
+        </article>
+        <article class="result">
+          <b>$7,979.95</b>
+          <h3>Managed spend, Durrani Traders</h3>
+          <p>Managed spend on my own store, in USD.</p>
+        </article>
+        <article class="result">
+          <b>1,450</b>
+          <h3>Followers, @wearetheattire.co</h3>
+          <p>Instagram account I managed. 22 posts, a UAE community marketplace for curated wardrobes.</p>
+        </article>
+        <article class="result">
+          <b>Own store</b>
+          <h3>Blumora, Durrani Traders</h3>
+          <p>Full-funnel Meta ads for my own Shopify store, blumora.pk. Pixel and Conversions API tracking throughout.</p>
+        </article>
+        <article class="result">
+          <b>Agency</b>
+          <h3>CIELO Agency</h3>
+          <p>Digital Marketing Specialist, remote, since February 2025. Paid social for agency clients.</p>
+        </article>
       </div>
     </section>
 
     <section class="section" id="work">
-      <p class="section-label">04 / SELECTED WORK</p>
-      <div>
-        <h2>Ads &amp; funnels,<br>from CIELO Agency.</h2>
-        <p class="lead">Selected work from CIELO Agency, where I work as Digital Marketing Specialist (remote, since February 2025). Full board on Figma.</p>
-        <div class="results-grid four">
-          <article class="result">
-            <b>CHIZL</b>
-            <h3>Finance &amp; fintech ads</h3>
-            <p>Meta ads for finance brands, including “Institutional tools cost $30k/yr. Retail tools miss the data. Chizl bridges both.” and “The future of finance brands isn't what you think”.</p>
-          </article>
-          <article class="result">
-            <b>LISOLA</b>
-            <h3>Brand &amp; creative direction</h3>
-            <p>Brand direction and moodboards, including LISOLA identity work and the 2Day Peptides and CADABRA moodboards.</p>
-          </article>
-          <article class="result">
-            <b>CIELO</b>
-            <h3>Funnels &amp; freebies</h3>
-            <p>Funnel and freebie campaigns, including the Claude Skills ads, the “Traffic isn't the problem. What it lands on is.” free-audit ads, and social media offer boards.</p>
-          </article>
-          <article class="result">
-            <b>AGE REJUVENATION</b>
-            <h3>Medical &amp; wellness content</h3>
-            <p>Social posts, ad banners and landing pages for Age Rejuvenation, a Florida medical and wellness clinic, including “BUY 40 BOTOX UNITS AND GET 10 FREE”, “Look younger Without Surgery” and “Wellness is a journey, not a destination.”</p>
-          </article>
-        </div>
-        <a class="figma-link" href="https://www.figma.com/buzz/fOhDSbQcYGkNGYhbEfREDd/CIELO-ADS---FUNNELS" target="_blank" rel="noopener noreferrer">View the full CIELO ads &amp; funnels board on Figma <span aria-hidden="true">↗</span></a>
-        <br>
-        <a class="figma-link" href="https://www.figma.com/design/2Ewbl40xkZdWtaFXifHLYx/Age-Rejuvenation---Sub-Brands-Content" target="_blank" rel="noopener noreferrer">View the Age Rejuvenation content board on Figma <span aria-hidden="true">↗</span></a>
-        <h3 class="examples-title">Examples from the boards</h3>
-        <p class="examples-note">Recreated from the Figma boards, with the real headlines.</p>
-        <div class="examples-grid">
-          <figure class="example ex-botox">
-            <div class="ex-creative">
-              <p class="ex-head">BUY 40 BOTOX UNITS AND GET 10 FREE</p>
-              <p class="ex-sub">*Only till Friday</p>
-            </div>
-            <figcaption>Age Rejuvenation · Ad banner</figcaption>
-          </figure>
-          <figure class="example ex-lowt">
-            <div class="ex-creative">
-              <p class="ex-head">What is Low T?</p>
-              <p class="ex-sub">Testosterone is a hormone that plays a crucial role in men’s health.</p>
-            </div>
-            <figcaption>Age Rejuvenation · Instagram post</figcaption>
-          </figure>
-          <figure class="example ex-chizl">
-            <div class="ex-creative">
-              <p class="ex-head">Institutional tools cost $30k/yr. Retail tools miss the data.</p>
-              <p class="ex-sub">Chizl bridges both.</p>
-            </div>
-            <figcaption>CHIZL · Meta ad</figcaption>
-          </figure>
-          <figure class="example ex-audit">
-            <div class="ex-creative">
-              <p class="ex-head">Traffic isn’t the problem. What it lands on is.</p>
-              <p class="ex-sub">Book a free audit</p>
-            </div>
-            <figcaption>CIELO · Free-audit ad</figcaption>
-          </figure>
-        </div>
+      <p class="section-label">04 / selected work</p>
+      <h2>Ads and funnels, from CIELO Agency.</h2>
+      <p class="lead">Selected work from CIELO Agency, where I work as Digital Marketing Specialist (remote, since February 2025). Full board on Figma.</p>
+      <div class="results-grid two">
+        <article class="result">
+          <b>CHIZL</b>
+          <h3>Finance and fintech ads</h3>
+          <p>Meta ads for finance brands, including “Institutional tools cost $30k/yr. Retail tools miss the data. Chizl bridges both.” and “The future of finance brands isn't what you think”.</p>
+        </article>
+        <article class="result">
+          <b>LISOLA</b>
+          <h3>Brand and creative direction</h3>
+          <p>Brand direction and moodboards, including LISOLA identity work and the 2Day Peptides and CADABRA moodboards.</p>
+        </article>
+        <article class="result">
+          <b>CIELO</b>
+          <h3>Funnels and freebies</h3>
+          <p>Funnel and freebie campaigns, including the Claude Skills ads, the “Traffic isn't the problem. What it lands on is.” free-audit ads, and social media offer boards.</p>
+        </article>
+        <article class="result">
+          <b>AGE REJUVENATION</b>
+          <h3>Medical and wellness content</h3>
+          <p>Social posts, ad banners and landing pages for Age Rejuvenation, a Florida medical and wellness clinic, including “BUY 40 BOTOX UNITS AND GET 10 FREE”, “Look younger Without Surgery” and “Wellness is a journey, not a destination.”</p>
+        </article>
+      </div>
+      <a class="figma-link" href="https://www.figma.com/buzz/fOhDSbQcYGkNGYhbEfREDd/CIELO-ADS---FUNNELS" target="_blank" rel="noopener noreferrer">View the full CIELO ads and funnels board on Figma <span aria-hidden="true">↗</span></a>
+      <br>
+      <a class="figma-link" href="https://www.figma.com/design/2Ewbl40xkZdWtaFXifHLYx/Age-Rejuvenation---Sub-Brands-Content" target="_blank" rel="noopener noreferrer">View the Age Rejuvenation content board on Figma <span aria-hidden="true">↗</span></a>
+      <h3 class="examples-title">Examples from the boards</h3>
+      <p class="examples-note">Recreated from the Figma boards, with the real headlines.</p>
+      <div class="examples-grid">
+        <figure class="example ex-botox">
+          <div class="ex-creative">
+            <p class="ex-head">BUY 40 BOTOX UNITS AND GET 10 FREE</p>
+            <p class="ex-sub">*Only till Friday</p>
+          </div>
+          <figcaption>Age Rejuvenation · Ad banner</figcaption>
+        </figure>
+        <figure class="example ex-lowt">
+          <div class="ex-creative">
+            <p class="ex-head">What is Low T?</p>
+            <p class="ex-sub">Testosterone is a hormone that plays a crucial role in men’s health.</p>
+          </div>
+          <figcaption>Age Rejuvenation · Instagram post</figcaption>
+        </figure>
+        <figure class="example ex-chizl">
+          <div class="ex-creative">
+            <p class="ex-head">Institutional tools cost $30k/yr. Retail tools miss the data.</p>
+            <p class="ex-sub">Chizl bridges both.</p>
+          </div>
+          <figcaption>CHIZL · Meta ad</figcaption>
+        </figure>
+        <figure class="example ex-audit">
+          <div class="ex-creative">
+            <p class="ex-head">Traffic isn’t the problem. What it lands on is.</p>
+            <p class="ex-sub">Book a free audit</p>
+          </div>
+          <figcaption>CIELO · Free-audit ad</figcaption>
+        </figure>
       </div>
     </section>
 
     <section class="section" id="feedback">
-      <p class="section-label">05 / CLIENT FEEDBACK</p>
-      <div>
-        <h2>What clients<br>say.</h2>
-        <div class="quotes">
-          <figure class="quote">
-            <blockquote>“Excellent service, very knowledgeable and excellent communicator. Bilal solved my issue by resolving my FB and IG set up for FB ads.”</blockquote>
-            <figcaption class="cite"><span class="stars" aria-label="5 out of 5 stars">★★★★★</span> 5.0 · Facebook/Instagram shop setup for FB ads · March 2023</figcaption>
-          </figure>
-          <figure class="quote">
-            <blockquote>“Bilal completed the task super quick and to the highest standard and also provided feedback on how we can manage our Facebook shop going forward. He is very easy to work with.”</blockquote>
-            <figcaption class="cite"><span class="stars" aria-label="5 out of 5 stars">★★★★★</span> 5.0 · Emma G., Facebook Shop Expert · September 2022</figcaption>
-          </figure>
-          <figure class="quote">
-            <blockquote>“Bilal is a strong communicator. He checks in with you daily to give an update of his work. He is creative and has amazing ideas.”</blockquote>
-            <figcaption class="cite"><span class="stars" aria-label="5 out of 5 stars">★★★★★</span> 5.0 · Braden L., Facebook Marketer · December 2022</figcaption>
-          </figure>
-        </div>
+      <p class="section-label">05 / client feedback</p>
+      <h2>What clients say.</h2>
+      <div class="quotes">
+        <figure class="quote">
+          <blockquote>“Excellent service, very knowledgeable and excellent communicator. Bilal solved my issue by resolving my FB and IG set up for FB ads.”</blockquote>
+          <figcaption class="cite"><span class="stars" aria-label="5 out of 5 stars">★★★★★</span> 5.0 · Facebook/Instagram shop setup for FB ads · March 2023</figcaption>
+        </figure>
+        <figure class="quote">
+          <blockquote>“Bilal completed the task super quick and to the highest standard and also provided feedback on how we can manage our Facebook shop going forward. He is very easy to work with.”</blockquote>
+          <figcaption class="cite"><span class="stars" aria-label="5 out of 5 stars">★★★★★</span> 5.0 · Emma G., Facebook Shop Expert · September 2022</figcaption>
+        </figure>
+        <figure class="quote">
+          <blockquote>“Bilal is a strong communicator. He checks in with you daily to give an update of his work. He is creative and has amazing ideas.”</blockquote>
+          <figcaption class="cite"><span class="stars" aria-label="5 out of 5 stars">★★★★★</span> 5.0 · Braden L., Facebook Marketer · December 2022</figcaption>
+        </figure>
       </div>
     </section>
 
-    <section class="section" id="contact">
-      <p class="section-label">06 / CONTACT</p>
-      <div>
-        <h2>Let’s talk<br>growth.</h2>
-        <div class="contact-links">
-          <a href="https://wa.me/923159057497" target="_blank" rel="noopener noreferrer">WhatsApp +92 315 9057497 <span aria-hidden="true">↗</span></a>
-          <a href="mailto:bilal.dourani@outlook.com">bilal.dourani@outlook.com <span aria-hidden="true">↗</span></a>
-          <a href="https://www.linkedin.com/in/bilal-ahmad-durrani" target="_blank" rel="noopener noreferrer">linkedin.com/in/bilal-ahmad-durrani <span aria-hidden="true">↗</span></a>
+    <section class="section" id="order">
+      <p class="section-label">06 / send the order</p>
+      <h2>Send the order.</h2>
+      <p class="lead">Your order is below. Fill in your details and send it on WhatsApp. I reply myself.</p>
+      <div class="receipt" aria-live="polite">
+        <h3>your order</h3>
+        <ul id="receipt-list"></ul>
+        <p class="empty" id="receipt-empty">Nothing picked yet. You can pick from the menu above, or just send a message.</p>
+      </div>
+      <form class="order-form" id="order-form">
+        <div>
+          <label for="f-name">Your name
+            <input id="f-name" name="name" type="text" required autocomplete="name" placeholder="Your full name">
+          </label>
         </div>
+        <div>
+          <label for="f-contact">WhatsApp or email
+            <input id="f-contact" name="contact" type="text" required autocomplete="email" placeholder="WhatsApp number or email address">
+          </label>
+        </div>
+        <div>
+          <label for="f-business">Business or website
+            <input id="f-business" name="business" type="text" autocomplete="organization" placeholder="Your store or brand, optional">
+          </label>
+        </div>
+        <div>
+          <label for="f-budget">Monthly ad budget
+            <select id="f-budget" name="budget">
+              <option>Not sure yet</option>
+              <option>Under $500 a month</option>
+              <option>$500 to $1,500 a month</option>
+              <option>$1,500 to $5,000 a month</option>
+              <option>$5,000+ a month</option>
+            </select>
+          </label>
+        </div>
+        <div>
+          <label for="f-message">Anything else you want me to know
+            <textarea id="f-message" name="message" placeholder="Your goal, your timeline, or a link to your ads, optional"></textarea>
+          </label>
+        </div>
+        <div>
+          <button class="btn" type="submit">send the order on WhatsApp</button>
+        </div>
+      </form>
+      <p class="form-note">This opens WhatsApp with your order ready to send. Nothing is stored anywhere. Or <a id="email-order-link" href="mailto:bilal.dourani@outlook.com?subject=New%20order%20from%20portfolio">email this order instead</a>.</p>
+      <div class="contact-links">
+        <a href="https://wa.me/923159057497" target="_blank" rel="noopener noreferrer">WhatsApp +92 315 9057497 <span aria-hidden="true">↗</span></a>
+        <a href="mailto:bilal.dourani@outlook.com">bilal.dourani@outlook.com <span aria-hidden="true">↗</span></a>
+        <a href="https://www.linkedin.com/in/bilal-ahmad-durrani" target="_blank" rel="noopener noreferrer">linkedin.com/in/bilal-ahmad-durrani <span aria-hidden="true">↗</span></a>
       </div>
     </section>
 
@@ -469,5 +563,101 @@
       <a class="top-link" href="#top">Back to top ↑</a>
     </footer>
   </main>
+
+  <div class="order-bar" role="status" aria-live="polite">
+    <span class="order-text" id="order-bar-text">your order: <span class="count">nothing picked yet</span></span>
+    <a class="btn" href="#order" id="order-bar-btn">send the order</a>
+  </div>
+
+  <script>
+    var SERVICES = {
+      meta: "Meta Ads and Performance Marketing",
+      creative: "Creative Strategy",
+      funnels: "Funnels",
+      audit: "Free Audit"
+    };
+    var order = [];
+    var barText = document.getElementById("order-bar-text");
+    var receiptList = document.getElementById("receipt-list");
+    var receiptEmpty = document.getElementById("receipt-empty");
+    var emailLink = document.getElementById("email-order-link");
+
+    function updateOrderUI() {
+      var names = order.map(function (id) { return SERVICES[id]; });
+      if (names.length === 0) {
+        barText.innerHTML = "your order: <span class=\"count\">nothing picked yet</span>";
+        receiptList.innerHTML = "";
+        receiptEmpty.style.display = "";
+      } else {
+        var label = names.length === 1 ? "1 item" : names.length + " items";
+        barText.textContent = "your order (" + label + "): " + names.join(", ");
+        receiptEmpty.style.display = "none";
+        receiptList.innerHTML = "";
+        names.forEach(function (name) {
+          var li = document.createElement("li");
+          li.textContent = name;
+          receiptList.appendChild(li);
+        });
+      }
+      updateEmailLink();
+    }
+
+    function orderMessageLines() {
+      var lines = [];
+      lines.push("Hi Bilal, I would like to order from your portfolio.");
+      var names = order.map(function (id) { return SERVICES[id]; });
+      if (names.length) { lines.push("Order: " + names.join(", ")); }
+      var name = document.getElementById("f-name").value.trim();
+      var contact = document.getElementById("f-contact").value.trim();
+      var business = document.getElementById("f-business").value.trim();
+      var budget = document.getElementById("f-budget").value;
+      var message = document.getElementById("f-message").value.trim();
+      if (name) { lines.push("Name: " + name); }
+      if (contact) { lines.push("Contact: " + contact); }
+      if (business) { lines.push("Business: " + business); }
+      lines.push("Monthly ad budget: " + budget);
+      if (message) { lines.push("Message: " + message); }
+      return lines;
+    }
+
+    function updateEmailLink() {
+      var body = orderMessageLines().join("\n");
+      emailLink.href = "mailto:bilal.dourani@outlook.com?subject=" +
+        encodeURIComponent("New order from portfolio") + "&body=" + encodeURIComponent(body);
+    }
+
+    document.querySelectorAll(".add-btn").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var id = btn.getAttribute("data-service");
+        var card = document.getElementById("card-" + id);
+        var pos = order.indexOf(id);
+        if (pos === -1) {
+          order.push(id);
+          card.classList.add("picked");
+          btn.setAttribute("aria-pressed", "true");
+          btn.textContent = "in your order ✓";
+        } else {
+          order.splice(pos, 1);
+          card.classList.remove("picked");
+          btn.setAttribute("aria-pressed", "false");
+          btn.textContent = "add to order";
+        }
+        updateOrderUI();
+      });
+    });
+
+    document.getElementById("order-form").addEventListener("submit", function (e) {
+      e.preventDefault();
+      var text = encodeURIComponent(orderMessageLines().join("\n"));
+      window.open("https://wa.me/923159057497?text=" + text, "_blank");
+    });
+
+    ["f-name", "f-contact", "f-business", "f-budget", "f-message"].forEach(function (id) {
+      document.getElementById(id).addEventListener("input", updateEmailLink);
+      document.getElementById(id).addEventListener("change", updateEmailLink);
+    });
+
+    updateOrderUI();
+  </script>
 </body>
 </html>
